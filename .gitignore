@@ -1,0 +1,73 @@
+# ==============================================================================
+# Secrets, Environment Variables & Credentials (NEVER COMMIT THESE)
+# ==============================================================================
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.secret
+*.credentials
+service-account*.json
+credentials.json
+
+# ==============================================================================
+# Python & Backend Runtime Artifacts
+# ==============================================================================
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+**/.venv/
+venv/
+**/venv/
+ENV/
+env/
+backend/uploads/
+**/uploads/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backend/resume_data.db
+
+# ==============================================================================
+# Next.js, Node.js & Frontend Build Artifacts
+# ==============================================================================
+node_modules/
+**/node_modules/
+frontend/.next/
+.next/
+frontend/out/
+frontend/coverage/
+frontend/*.tsbuildinfo
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==============================================================================
+# IDE, OS & Local Tooling
+# ==============================================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.log
+.git.frontend-backup/
+
+# AI Assistant Local Metadata
+AGENTS.md
+CLAUDE.md
+**/AGENTS.md
+**/CLAUDE.md

@@ -1,0 +1,88 @@
+{
+    "skills": {
+        "ai_engineering": [
+            "llm", "llms", "large language models", "rag", "retrieval augmented generation",
+            "langchain", "langgraph", "llamaindex", "mcp", "model context protocol",
+            "prompt engineering", "fine-tuning", "lora", "qlora", "hugging face",
+            "transformers", "openai", "gemini", "claude", "anthropic", "ollama", "vllm",
+            "vector database", "pgvector", "faiss", "pinecone", "chromadb", "qdrant",
+            "agentic ai", "ai agents", "mlops", "mlflow", "wandb", "shap", "explainable ai"
+        ],
+        "data_science": [
+            "python", "r", "sql", "tensorflow", "pytorch", "keras", "scikit-learn",
+            "pandas", "numpy", "matplotlib", "seaborn", "tableau", "power bi",
+            "machine learning", "deep learning", "nlp", "natural language processing",
+            "computer vision", "data analysis", "data visualization", "statistics",
+            "big data", "hadoop", "spark", "data mining", "predictive modeling",
+            "neural networks", "regression", "classification", "clustering",
+            "random forest", "xgboost", "lightgbm", "jupyter", "streamlit",
+            "data engineering", "etl", "data warehousing", "a/b testing", "dbt", "snowflake"
+        ],
+        "web_development": [
+            "html", "css", "javascript", "typescript", "react", "react.js", "reactjs",
+            "angular", "angular.js", "angularjs", "vue", "vue.js", "vuejs",
+            "next.js", "nextjs", "node.js", "nodejs", "express", "express.js",
+            "django", "flask", "fastapi", "php", "laravel", "wordpress",
+            "bootstrap", "tailwind", "shadcn", "sass", "less", "webpack", "vite",
+            "rest api", "graphql", "trpc", "ajax", "jquery", "redux", "zustand",
+            "prisma", "drizzle", "sequelize", "mongoose", "supabase", "playwright", "vitest"
+        ],
+        "mobile_development": [
+            "android", "ios", "swift", "kotlin", "flutter", "dart",
+            "react native", "xamarin", "objective-c", "xcode", "android studio",
+            "firebase", "realm", "core data", "swiftui", "jetpack compose", "expo"
+        ],
+        "devops": [
+            "docker", "kubernetes", "aws", "azure", "gcp", "google cloud",
+            "ci/cd", "jenkins", "github actions", "gitlab ci", "terraform",
+            "ansible", "linux", "bash", "shell scripting", "nginx", "apache",
+            "monitoring", "grafana", "prometheus", "elk stack", "microservices",
+            "cloudflare", "vercel", "cloud run", "opentelemetry"
+        ],
+        "ui_ux": [
+            "figma", "adobe xd", "sketch", "invision", "zeplin", "balsamiq",
+            "photoshop", "illustrator", "after effects", "premiere pro",
+            "indesign", "ui design", "ux design", "user research",
+            "wireframing", "prototyping", "interaction design", "visual design",
+            "design thinking", "usability testing", "information architecture", "design systems"
+        ],
+        "general": [
+            "git", "github", "gitlab", "bitbucket", "jira", "agile", "scrum",
+            "kanban", "project management", "communication", "leadership",
+            "problem solving", "teamwork", "critical thinking",
+            "java", "c++", "c#", "go", "rust", "ruby", "scala", "perl",
+            "mongodb", "postgresql", "mysql", "redis", "elasticsearch",
+            "oracle", "sqlite", "cassandra", "dynamodb",
+            ".net", "spring boot", "hibernate", "maven", "gradle"
+        ]
+    },
+    "field_keywords": {
+        "AI / LLM Engineering": [
+            "llm", "llms", "rag", "langchain", "langgraph", "llamaindex", "mcp",
+            "prompt engineering", "fine-tuning", "hugging face", "transformers",
+            "openai", "gemini", "claude", "ollama", "pgvector", "faiss", "pinecone",
+            "agentic ai", "ai agents", "mlops", "shap"
+        ],
+        "Data Science": [
+            "tensorflow", "keras", "pytorch", "machine learning", "deep learning",
+            "data analysis", "pandas", "numpy", "scikit-learn", "nlp", "computer vision",
+            "statistics", "data visualization", "tableau", "power bi", "big data", "hadoop", "spark"
+        ],
+        "Web Development": [
+            "react", "angular", "vue", "node.js", "django", "flask", "fastapi",
+            "html", "css", "javascript", "typescript", "next.js", "express",
+            "php", "laravel", "wordpress", "bootstrap", "tailwind", "supabase"
+        ],
+        "Mobile Development": [
+            "android", "ios", "flutter", "react native", "swift", "kotlin", "dart", "xamarin", "expo"
+        ],
+        "DevOps": [
+            "docker", "kubernetes", "aws", "azure", "gcp", "ci/cd", "jenkins",
+            "terraform", "ansible", "linux", "grafana", "prometheus", "cloud run"
+        ],
+        "UI/UX Design": [
+            "figma", "adobe xd", "sketch", "ui design", "ux design", "wireframing",
+            "prototyping", "photoshop", "illustrator", "user research", "design thinking"
+        ]
+    }
+}
