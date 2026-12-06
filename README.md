@@ -2,10 +2,11 @@
 
 # ResumeAI — Explainable ATS, Semantic Job Matcher & AI Career Copilot
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live%20App-Vercel-000000.svg?logo=vercel&logoColor=white)](https://resume-ai-ruddy-zeta.vercel.app)
 [![Agensi.io Skill](https://img.shields.io/badge/Agensi.io-Agent%20Skill%20(Free)-8b5cf6.svg)](https://www.agensi.io/skills/resume-ai)
+[![API Docs](https://img.shields.io/badge/API%20Docs-Swagger%20UI-009688.svg?logo=fastapi&logoColor=white)](https://resume-ai-backend-jvxj.onrender.com/docs)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.128-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16.3-000000.svg?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![React 19](https://img.shields.io/badge/React-19.2-61DAFB.svg?logo=react&logoColor=black)](https://react.dev/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.5-F7931E.svg?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
@@ -13,9 +14,11 @@
 
 **An end-to-end NLP & Machine Learning career platform that parses PDF/DOCX resumes with ATS X-Ray diagnostics, imports live job URLs, computes 3-signal semantic job alignment with SHAP Explainable AI, tailors STAR bullets, tracks applications on a Kanban board, and conducts scored mock interviews.**
 
+### [Launch Live Web App →](https://resume-ai-ruddy-zeta.vercel.app) &nbsp;·&nbsp; [Try Free AI Agent Skill (Agensi.io) →](https://www.agensi.io/skills/resume-ai) &nbsp;·&nbsp; [Live API Docs →](https://resume-ai-backend-jvxj.onrender.com/docs)
+
 ![ResumeAI Architecture Infographic](assets/repo_infographic.jpg)
 
-**[Try ResumeAI as a Free AI Agent Skill on Agensi.io →](https://www.agensi.io/skills/resume-ai)** *(Works with Claude Code, Cursor, Codex CLI, Gemini CLI & 30+ MCP agents — live Indeed, Google Jobs & Y Combinator job data included)*
+*Deployed full-stack in production: **Vercel** (Next.js 16 Frontend) · **Render Docker** (FastAPI + spaCy + scikit-learn API) · **Neon** (Serverless PostgreSQL)*
 
 </div>
 
