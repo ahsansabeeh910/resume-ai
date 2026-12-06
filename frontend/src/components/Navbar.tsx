@@ -1,11 +1,47 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FileText, Target, MessageCircle, BarChart3, Kanban } from "lucide-react";
 
+const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+
 export default function Navbar() {
   const pathname = usePathname();
+  const [apiState, setApiState] = useState<"idle" | "waking" | "ready">("idle");
+
+  // Silently pre-warm the backend on first page load so Render wakes while user browses.
+  useEffect(() => {
+    let active = true;
+    const slowTimer = window.setTimeout(() => {
+      if (active) setApiState("waking");
+    }, 1500);
+
+    fetch(`${API}/health`, { method: "GET", cache: "no-store" })
+      .then((res) => {
+        if (active && res.ok) setApiState("ready");
+      })
+      .catch(() => {
+        // Retry once quietly if cold start timed out on first hop
+        window.setTimeout(() => {
+          if (!active) return;
+          fetch(`${API}/health`, { method: "GET", cache: "no-store" })
+            .then((r) => {
+              if (active && r.ok) setApiState("ready");
+            })
+            .catch(() => {});
+        }, 4000);
+      })
+      .finally(() => {
+        window.clearTimeout(slowTimer);
+      });
+
+    return () => {
+      active = false;
+      window.clearTimeout(slowTimer);
+    };
+  }, []);
 
   const links = [
     { href: "/analyze", label: "Analyze", icon: <FileText size={16} /> },
@@ -33,19 +69,76 @@ export default function Navbar() {
         ResumeAI
       </Link>
 
-      <ul className="navbar-links">
-        {links.map((link) => (
-          <li key={link.href}>
-            <Link
-              href={link.href}
-              className={pathname === link.href ? "active" : ""}
-            >
-              {link.icon}
-              {link.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
+        {apiState === "waking" && (
+          <span
+            title="Free backend container is waking from idle sleep (~25-40s)"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "6px",
+              fontSize: "0.75rem",
+              padding: "4px 10px",
+              borderRadius: "999px",
+              background: "rgba(245, 158, 11, 0.14)",
+              border: "1px solid rgba(245, 158, 11, 0.35)",
+              color: "#fbbf24",
+              whiteSpace: "nowrap",
+            }}
+          >
+            <span
+              style={{
+                width: "7px",
+                height: "7px",
+                borderRadius: "50%",
+                background: "#f59e0b",
+              }}
+            />
+            Waking server...
+          </span>
+        )}
+        {apiState === "ready" && (
+          <span
+            title="Backend API online"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "6px",
+              fontSize: "0.75rem",
+              padding: "4px 10px",
+              borderRadius: "999px",
+              background: "rgba(16, 185, 129, 0.12)",
+              border: "1px solid rgba(16, 185, 129, 0.3)",
+              color: "#34d399",
+              whiteSpace: "nowrap",
+            }}
+          >
+            <span
+              style={{
+                width: "7px",
+                height: "7px",
+                borderRadius: "50%",
+                background: "#10b981",
+              }}
+            />
+            API Online
+          </span>
+        )}
+
+        <ul className="navbar-links">
+          {links.map((link) => (
+            <li key={link.href}>
+              <Link
+                href={link.href}
+                className={pathname === link.href ? "active" : ""}
+              >
+                {link.icon}
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
     </nav>
   );
 }
