@@ -3,6 +3,7 @@
 # ResumeAI — Explainable ATS, Semantic Job Matcher & AI Career Copilot
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](LICENSE)
+[![Agensi.io Skill](https://img.shields.io/badge/Agensi.io-Agent%20Skill%20(Free)-8b5cf6.svg)](https://www.agensi.io/skills/resume-ai)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.128-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16.3-000000.svg?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
@@ -14,7 +15,19 @@
 
 ![ResumeAI Architecture Infographic](assets/repo_infographic.jpg)
 
+**[Try ResumeAI as a Free AI Agent Skill on Agensi.io →](https://www.agensi.io/skills/resume-ai)** *(Works with Claude Code, Cursor, Codex CLI, Gemini CLI & 30+ MCP agents — live Indeed, Google Jobs & Y Combinator job data included)*
+
 </div>
+
+---
+
+## Use Directly Inside Your AI Agent (No Server Setup)
+
+Prefer running ResumeAI straight from **Claude Code, Cursor, Codex CLI, or Gemini CLI** without hosting Next.js or FastAPI?
+
+- **Live Marketplace Listing:** **[Resume AI on Agensi.io (Free · Security Scanned)](https://www.agensi.io/skills/resume-ai)**
+- **Creator Profile:** [Sabeeh Ahsan on Agensi.io](https://www.agensi.io/creators/sabeeh-ahsan)
+- **Zero Buyer API Keys Required:** Connects your local `.pdf`/`.docx` ATS X-Ray, 3-signal SHAP matcher, and 4-axis STAR mock interviewer directly with live **Indeed**, **Google Jobs**, and **Y Combinator** job listings through Agensi MCP tools.
 
 ---
 
