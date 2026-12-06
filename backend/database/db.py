@@ -10,8 +10,17 @@ import os
 BACKEND_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BACKEND_DIR / ".env")
 
+def _normalize_database_url(url: str) -> str:
+    """Normalize Neon/Supabase/Render postgres:// or postgresql:// URLs for psycopg v3."""
+    if url.startswith("postgres://"):
+        return "postgresql+psycopg://" + url[len("postgres://"):]
+    if url.startswith("postgresql://") and "+psycopg" not in url:
+        return "postgresql+psycopg://" + url[len("postgresql://"):]
+    return url
+
+
 DEFAULT_DATABASE_URL = "sqlite:///" + str(BACKEND_DIR / "resume_data.db")
-DATABASE_URL = os.getenv("DATABASE_URL") or DEFAULT_DATABASE_URL
+DATABASE_URL = _normalize_database_url((os.getenv("DATABASE_URL") or "").strip() or DEFAULT_DATABASE_URL)
 IS_SQLITE = DATABASE_URL.startswith("sqlite")
 
 engine = create_engine(
